@@ -1,25 +1,25 @@
 class Link < Formula
-  desc "Ultra-fast, sub-10MB Rust port of Executor — everything your agent needs, drivable as code"
+  desc "A local MCP gateway for tools, APIs and TypeScript apps"
   homepage "https://github.com/novnski/link#readme"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/novnski/link/releases/download/v0.2.0/link-aarch64-apple-darwin.tar.gz"
-      sha256 "f00d9253ed9eb7b58068388f969c55706a902a90068db6e808684442549debb5"
+      url "https://github.com/novnski/link/releases/download/v0.2.1/link-aarch64-apple-darwin.tar.gz"
+      sha256 "cf47a44cff2478f30770db6739e2d5ccc4cf738e44eb5bcb28628cee662bbae3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/novnski/link/releases/download/v0.2.0/link-x86_64-apple-darwin.tar.gz"
-      sha256 "488d2081af4329c9ad4d3dd4fd3482936b447ee1bce2e19f6a1092ecffe67f47"
+      url "https://github.com/novnski/link/releases/download/v0.2.1/link-x86_64-apple-darwin.tar.gz"
+      sha256 "294a75082ac838c0332378fadca5d39ccf62aa9a2b1b4f087e2f8dcfb3a7319a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/novnski/link/releases/download/v0.2.0/link-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3110e3c2bffcac8d1c8c556bd3f8ffb5489db446eafe97f0f1383a08ae2e2f8e"
+      url "https://github.com/novnski/link/releases/download/v0.2.1/link-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6becb4b3ddfd3b54d9f265e4a2e2f650d7c6cb268ab13b68f600b5f391720b5a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/novnski/link/releases/download/v0.2.0/link-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1a7b7d7ed334279033b436d66eb4d3ee773613d5b5d013fac2649d1805414f06"
+      url "https://github.com/novnski/link/releases/download/v0.2.1/link-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "97ccf66fbc6de00acb16a2a88c2757dee2aba279e75759383cb2a56111f3154e"
     end
   end
   license "MIT"
