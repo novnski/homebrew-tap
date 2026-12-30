@@ -1,25 +1,25 @@
 class Link < Formula
   desc "A local MCP gateway for tools, APIs and TypeScript apps"
   homepage "https://github.com/novnski/link#readme"
-  version "0.4.0"
+  version "0.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/novnski/link/releases/download/v0.4.0/link-aarch64-apple-darwin.tar.gz"
-      sha256 "b4257104a808fd0bad7047ce27cad58b96c00fc52fb2059bf9462b0349ff180a"
+      url "https://github.com/novnski/link/releases/download/v0.4.1/link-aarch64-apple-darwin.tar.gz"
+      sha256 "7b416ca2e67740633185624335cf8e07852f5479192b887937f94477104615e7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/novnski/link/releases/download/v0.4.0/link-x86_64-apple-darwin.tar.gz"
-      sha256 "256963245384363732d96461beb76c0991b5ed3d263c235a17e79766eb4acdb0"
+      url "https://github.com/novnski/link/releases/download/v0.4.1/link-x86_64-apple-darwin.tar.gz"
+      sha256 "fc0e47b9f328b2365e5373554103356f293f6ab5da0da1ceba5d0ed13ea86a75"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/novnski/link/releases/download/v0.4.0/link-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5e6798841ed9b0b31823c05a827ac9432d1ba124116c221fe8fa35db79e5de1d"
+      url "https://github.com/novnski/link/releases/download/v0.4.1/link-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b69a1722e2fcfb5fa8b9f8e77c5150f029c557ed92b774f3ceb48bcffd39bb0e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/novnski/link/releases/download/v0.4.0/link-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "91dd51a8c9eea2be652e1723be41a0ebd4f7954e61f6b9c5ba5582d9fbab095f"
+      url "https://github.com/novnski/link/releases/download/v0.4.1/link-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4134d5f46879a160e7a5151b420798055ec1724cc773e020b219e62e91a647a0"
     end
   end
   license "MIT"
